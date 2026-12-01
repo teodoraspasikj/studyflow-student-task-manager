@@ -28,26 +28,32 @@ Requires Python 3.9 or newer.
 2. Open a terminal in the project folder.
 3. Create and activate a virtual environment:
 
-    **macOS / Linux**
-    ```bash
-    python3 -m venv .venv
-    source .venv/bin/activate
-    ```
+   **macOS / Linux**
 
-    **Windows**
-    ```bash
-    py -m venv .venv
-    .venv\Scripts\activate
-    ```
+   ```bash
+   python3 -m venv .venv
+   source .venv/bin/activate
+   ```
+
+   **Windows**
+
+   ```bash
+   py -m venv .venv
+   .venv\Scripts\activate
+   ```
 
 4. Install dependencies:
+
    ```bash
    pip install -r requirements.txt
    ```
+
 5. Start the application:
+
    ```bash
    python app.py
    ```
+
 6. Open http://127.0.0.1:5000 in your browser.
 
 The SQLite database is created automatically the first time the application starts.
