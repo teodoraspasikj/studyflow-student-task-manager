@@ -28,17 +28,17 @@ Requires Python 3.9 or newer.
 2. Open a terminal in the project folder.
 3. Create and activate a virtual environment:
 
-   **macOS / Linux**
-   ```bash
-   python3 -m venv .venv
-   source .venv/bin/activate
-   ```
+    **macOS / Linux**
+    ```bash
+    python3 -m venv .venv
+    source .venv/bin/activate
+    ```
 
-   **Windows**
-   ```bash
-   py -m venv .venv
-   .venv\Scripts\activate
-   ```
+    **Windows**
+    ```bash
+    py -m venv .venv
+    .venv\Scripts\activate
+    ```
 
 4. Install dependencies:
    ```bash
