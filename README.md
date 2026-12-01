@@ -28,22 +28,15 @@ Requires Python 3.9 or newer.
 2. Open a terminal in the project folder.
 3. Create and activate a virtual environment:
 
-  
-    **macOS / Linux**
+**macOS / Linux**
 
-    ```bash
-    python3 -m venv .venv
-    source .venv/bin/activate
-    ```
+- `python3 -m venv .venv`
+- `source .venv/bin/activate`
 
+**Windows**
 
-   
-    **Windows**
-    
-    ```bash
-    py -m venv .venv
-    .venv\Scripts\activate
-    ```
+- `py -m venv .venv`
+- `.venv\Scripts\activate`
 
 
 4. Install dependencies:
@@ -74,15 +67,10 @@ The SQLite database is created automatically the first time the application star
 
 ## Example task JSON
 
-
-```json
-{
-  "title": "Prepare database project",
-  "subject": "Databases",
-  "due_date": "2026-12-15",
-  "priority": "High"
-}
-```
+- `title`: Prepare database project
+- `subject`: Databases
+- `due_date`: 2026-12-15
+- `priority`: High
 
 
 ## Project structure
