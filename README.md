@@ -13,6 +13,10 @@ StudyFlow is a small full-stack web application that helps students organize ass
 - Persistent storage with SQLite
 - Responsive layout for desktop and mobile
 
+## Dashboard Preview
+
+![StudyFlow Dashboard](screenshots/dashboard.png)
+
 ## Tech stack
 
 - **Frontend:** HTML, CSS, JavaScript
