@@ -37,7 +37,7 @@ Requires Python 3.9 or newer.
    **Windows**
    ```bash
    py -m venv .venv
-   .venv\\Scripts\\activate
+   .venv\Scripts\activate
    ```
 
 4. Install dependencies:
